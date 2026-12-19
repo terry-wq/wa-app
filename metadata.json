@@ -1,0 +1,6 @@
+{
+  "name": "WA Monitor Termux",
+  "description": "Sistema de respaldo y monitoreo de WhatsApp en Go (whatsmeow + SQLite WAL + Telegram + PM2) para Termux ARM64.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
